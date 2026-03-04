@@ -80,14 +80,7 @@
     "noSignals": "No recent high-severity signals.",
     "assessmentUnavailable": "Assessment unavailable.",
     "noNews": "No recent country-specific coverage.",
-    "noMarkets": "No active markets for this country.",
     "noIndicators": "No country-specific indicators available.",
-    "components": {
-      "unrest": "Unrest",
-      "conflict": "Conflict",
-      "security": "Security",
-      "information": "Information"
-    },
     "nearbyPorts": "Nearby Ports",
     "detected": "Detected",
     "notDetected": "No",
@@ -1197,6 +1190,11 @@
       "headlineMemoryDesc": "Remember seen headlines to highlight new stories",
       "streamAlwaysOnLabel": "Keep live streams running",
       "streamAlwaysOnDesc": "Prevents Live Cams and Live News from auto-pausing when you are idle. Recommended for second-monitor / wallboard usage. Disable (Eco) to save CPU/bandwidth."
+    },
+    "settings": {
+      "dataManagementLabel": "Data Management",
+      "exportSettings": "Export Settings",
+      "importSettings": "Import Settings"
     },
     "cascade": {
       "noImpacts": "No country impacts detected",
@@ -2335,3 +2333,4 @@
     "all": "All"
   }
 }
+

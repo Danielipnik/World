@@ -2117,6 +2117,11 @@
       }
     }
   },
+  "settings": {
+    "dataManagementLabel": "Gestion des données",
+    "exportSettings": "Exporter les paramètres",
+    "importSettings": "Importer des paramètres"
+  },
   "common": {
     "loading": "Chargement...",
     "error": "Erreur",
@@ -2178,3 +2183,4 @@
     "rateLimitedMarket": "Données de marché temporairement limitées — nouvelle tentative automatique"
   }
 }
+
